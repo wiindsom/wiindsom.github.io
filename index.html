@@ -1,0 +1,861 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Relay connects AI assistants to your applications and automates everyday workflows.">
+
+    <title>Relay — AI Integration Platform</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- Icons -->
+
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg">
+
+        <symbol id="logo" viewBox="0 0 32 32">
+            <path d="M3 9H24M18 3L24 9L18 15M29 23H8M14 17L8 23L14 29"
+                fill="none" stroke="currentColor" stroke-width="2.8"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol id="arrow" viewBox="0 0 24 24">
+            <path d="M4 12H20M14 6L20 12L14 18"
+                fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol id="check" viewBox="0 0 24 24">
+            <path d="M5 12L10 17L19 7"
+                fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol id="connection" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="8" width="7" height="8" rx="2"/>
+                <rect x="15" y="8" width="7" height="8" rx="2"/>
+                <path d="M9 12H15"/>
+            </g>
+        </symbol>
+
+        <symbol id="automation" viewBox="0 0 24 24">
+            <path d="M13 2L4 14H11L10 22L20 10H13Z"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol id="shield" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3L20 6V12C20 17 16 20 12 22C8 20 4 17 4 12V6Z"/>
+                <path d="M8 12L11 15L16 9"/>
+            </g>
+        </symbol>
+
+        <symbol id="mail" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7L12 13L21 7"/>
+            </g>
+        </symbol>
+
+        <symbol id="phone" viewBox="0 0 24 24">
+            <path d="M7 3H4C3 3 3 4 3 5C3 14 10 21 19 21C20 21 21 21 21 20V17L16 14L13 17C10 15 9 14 7 11L10 8Z"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol id="drive" viewBox="0 0 24 24">
+            <path fill="#34A853" d="M9 3H15L7 17H1Z"/>
+            <path fill="#FBBC05" d="M15 3L23 17H17L9 3Z"/>
+            <path fill="#4285F4" d="M1 17H23L20 22H4Z"/>
+        </symbol>
+
+        <symbol id="microsoft" viewBox="0 0 24 24">
+            <path fill="#F25022" d="M2 2H11V11H2Z"/>
+            <path fill="#7FBA00" d="M13 2H22V11H13Z"/>
+            <path fill="#00A4EF" d="M2 13H11V22H2Z"/>
+            <path fill="#FFB900" d="M13 13H22V22H13Z"/>
+        </symbol>
+
+        <symbol id="slack" viewBox="0 0 24 24">
+            <g stroke-width="4" stroke-linecap="round">
+                <path d="M9 3V9M3 9H3" stroke="#36C5F0"/>
+                <path d="M15 3H15M15 9H21" stroke="#2EB67D"/>
+                <path d="M21 15H21M15 15V21" stroke="#ECB22E"/>
+                <path d="M9 21H9M3 15H9" stroke="#E01E5A"/>
+            </g>
+        </symbol>
+
+    </svg>
+
+
+    <!-- Navigation -->
+
+    <header class="header">
+
+        <div class="container navigation">
+
+            <a class="brand" href="#top">
+                <svg aria-hidden="true"><use href="#logo"/></svg>
+                relay
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="#platform">Platform</a>
+                <a href="#integrations">Integrations</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <a class="button button-outline" href="#contact">
+                Contact us
+                <svg aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero -->
+
+        <section class="container hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Connect your AI to the tools you use.
+                </h1>
+
+                <p>
+                    Relay brings your applications together through
+                    the Model Context Protocol (MCP). Find information,
+                    automate routine tasks, and work across multiple
+                    applications from a single assistant.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="button button-primary" href="#platform">
+                        Explore Relay
+                        <svg aria-hidden="true"><use href="#arrow"/></svg>
+                    </a>
+
+                    <a class="text-link" href="#pricing">
+                        View pricing
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Interactive Product Demo -->
+
+            <div class="demo">
+
+                <div class="demo-header">
+
+                    <div class="demo-title">
+                        <svg aria-hidden="true"><use href="#logo"/></svg>
+                        Workflow preview
+                    </div>
+
+                    <span class="demo-status">Interactive demo</span>
+
+                </div>
+
+                <fieldset class="demo-content">
+
+                    <legend class="visually-hidden">
+                        Select a workflow example
+                    </legend>
+
+                    <input class="visually-hidden"
+                        type="radio" name="workflow"
+                        id="demo-files" checked>
+
+                    <input class="visually-hidden"
+                        type="radio" name="workflow"
+                        id="demo-email">
+
+                    <input class="visually-hidden"
+                        type="radio" name="workflow"
+                        id="demo-team">
+
+                    <div class="demo-tabs">
+                        <label for="demo-files">Documents</label>
+                        <label for="demo-email">Email</label>
+                        <label for="demo-team">Team updates</label>
+                    </div>
+
+
+                    <!-- Documents -->
+
+                    <div class="demo-panel files-panel">
+
+                        <div class="request">
+
+                            <div class="user-avatar">U</div>
+
+                            <div>
+                                <span>Your request</span>
+
+                                <p>
+                                    Find my latest project documents
+                                    and summarize the important updates.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="execution">
+
+                            <div class="execution-row">
+
+                                <div class="app-icon">
+                                    <svg><use href="#drive"/></svg>
+                                </div>
+
+                                <div class="execution-text">
+                                    <strong>Search Google Drive</strong>
+                                    <small>4 matching documents</small>
+                                </div>
+
+                                <svg class="check"><use href="#check"/></svg>
+
+                            </div>
+
+                            <div class="execution-row">
+
+                                <div class="app-icon relay-icon">
+                                    <svg><use href="#logo"/></svg>
+                                </div>
+
+                                <div class="execution-text">
+                                    <strong>Summarize documents</strong>
+                                    <small>Project highlights extracted</small>
+                                </div>
+
+                                <svg class="check"><use href="#check"/></svg>
+
+                            </div>
+
+                        </div>
+
+                        <div class="demo-result">
+                            <svg><use href="#check"/></svg>
+                            Your project summary is ready.
+                        </div>
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="demo-panel email-panel">
+
+                        <div class="request">
+
+                            <div class="user-avatar">U</div>
+
+                            <div>
+                                <span>Your request</span>
+
+                                <p>
+                                    Review my unread emails and draft
+                                    replies to important messages.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="execution">
+
+                            <div class="execution-row">
+
+                                <div class="app-icon">
+                                    <svg><use href="#microsoft"/></svg>
+                                </div>
+
+                                <div class="execution-text">
+                                    <strong>Review Outlook inbox</strong>
+                                    <small>3 messages require attention</small>
+                                </div>
+
+                                <svg class="check"><use href="#check"/></svg>
+
+                            </div>
+
+                            <div class="execution-row">
+
+                                <div class="app-icon relay-icon">
+                                    <svg><use href="#logo"/></svg>
+                                </div>
+
+                                <div class="execution-text">
+                                    <strong>Prepare email drafts</strong>
+                                    <small>Replies generated</small>
+                                </div>
+
+                                <svg class="check"><use href="#check"/></svg>
+
+                            </div>
+
+                        </div>
+
+                        <div class="demo-result">
+                            <svg><use href="#check"/></svg>
+                            Three drafts are ready for your approval.
+                        </div>
+
+                    </div>
+
+
+                    <!-- Team Updates -->
+
+                    <div class="demo-panel team-panel">
+
+                        <div class="request">
+
+                            <div class="user-avatar">U</div>
+
+                            <div>
+                                <span>Your request</span>
+
+                                <p>
+                                    Collect this week's project updates
+                                    and prepare a report for my team.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="execution">
+
+                            <div class="execution-row">
+
+                                <div class="app-icon">
+                                    <svg><use href="#slack"/></svg>
+                                </div>
+
+                                <div class="execution-text">
+                                    <strong>Review Slack discussions</strong>
+                                    <small>Project updates collected</small>
+                                </div>
+
+                                <svg class="check"><use href="#check"/></svg>
+
+                            </div>
+
+                            <div class="execution-row">
+
+                                <div class="app-icon">
+                                    <svg><use href="#drive"/></svg>
+                                </div>
+
+                                <div class="execution-text">
+                                    <strong>Prepare a report</strong>
+                                    <small>Google document generated</small>
+                                </div>
+
+                                <svg class="check"><use href="#check"/></svg>
+
+                            </div>
+
+                        </div>
+
+                        <div class="demo-result">
+                            <svg><use href="#check"/></svg>
+                            Your weekly report is ready to share.
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+            </div>
+
+        </section>
+
+
+        <!-- Integrations -->
+
+        <section class="container integrations" id="integrations">
+
+            <div class="integration-heading">
+                <h2>Integrations</h2>
+                <p>Planned platform support</p>
+            </div>
+
+            <div class="integration-groups">
+
+                <div class="integration-group">
+
+                    <h3>AI providers</h3>
+
+                    <div class="integration-items">
+
+                        <div class="integration-item">
+                            <span>OpenAI</span>
+                        </div>
+
+                        <div class="integration-item">
+                            <span>Anthropic</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="integration-group">
+
+                    <h3>Applications</h3>
+
+                    <div class="integration-items">
+
+                        <div class="integration-item">
+                            <svg><use href="#drive"/></svg>
+                            <span>Google Workspace</span>
+                        </div>
+
+                        <div class="integration-item">
+                            <svg><use href="#microsoft"/></svg>
+                            <span>Microsoft 365</span>
+                        </div>
+
+                        <div class="integration-item">
+                            <svg><use href="#slack"/></svg>
+                            <span>Slack</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Platform -->
+
+        <section class="container section" id="platform">
+
+            <div class="section-heading">
+
+                <h2>What Relay does</h2>
+
+                <p>
+                    Connect, automate, and manage your applications
+                    without extensive programming knowledge.
+                </p>
+
+            </div>
+
+            <div class="capabilities">
+
+                <article class="capability">
+
+                    <div class="capability-icon">
+                        <svg><use href="#connection"/></svg>
+                    </div>
+
+                    <h3>Application integration</h3>
+
+                    <p>
+                        Connect AI assistants to documents, emails,
+                        business applications, and external APIs
+                        through a standardized interface.
+                    </p>
+
+                </article>
+
+                <article class="capability">
+
+                    <div class="capability-icon">
+                        <svg><use href="#automation"/></svg>
+                    </div>
+
+                    <h3>Workflow automation</h3>
+
+                    <p>
+                        Automate repetitive activities across your
+                        applications, reducing manual work and the
+                        need to constantly switch between tools.
+                    </p>
+
+                </article>
+
+                <article class="capability">
+
+                    <div class="capability-icon">
+                        <svg><use href="#shield"/></svg>
+                    </div>
+
+                    <h3>Access management</h3>
+
+                    <p>
+                        Manage application connections and permissions
+                        in one place, with control over what information
+                        your AI assistant can access.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="protocol-note">
+
+                <p>
+                    Built around the Model Context Protocol,
+                    an open standard for connecting AI applications
+                    to external tools and data.
+                </p>
+
+                <a class="text-link"
+                    href="https://modelcontextprotocol.io/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Learn about MCP
+                    <svg><use href="#arrow"/></svg>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Pricing -->
+
+        <section class="pricing-section" id="pricing">
+
+            <div class="container section">
+
+                <div class="section-heading pricing-heading">
+
+                    <h2>Plans & pricing</h2>
+
+                    <p>Monthly subscriptions in USD.</p>
+
+                </div>
+
+                <div class="pricing-grid">
+
+                    <article class="plan">
+
+                        <h3>Individual</h3>
+
+                        <p class="plan-description">
+                            For personal productivity.
+                        </p>
+
+                        <div class="price">
+                            $15<span>/ month</span>
+                        </div>
+
+                        <ul>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Personal workspace
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Essential integrations
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Basic automation
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Online support
+                            </li>
+                        </ul>
+
+                        <a class="button plan-button" href="#contact">
+                            Inquire
+                            <svg><use href="#arrow"/></svg>
+                        </a>
+
+                    </article>
+
+                    <article class="plan featured">
+
+                        <h3>Professional</h3>
+
+                        <p class="plan-description">
+                            For freelancers and developers.
+                        </p>
+
+                        <div class="price">
+                            $30<span>/ month</span>
+                        </div>
+
+                        <ul>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Everything in Individual
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Expanded integrations
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Advanced workflows
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Developer tools
+                            </li>
+                        </ul>
+
+                        <a class="button button-primary plan-button"
+                            href="#contact">
+
+                            Inquire
+                            <svg><use href="#arrow"/></svg>
+
+                        </a>
+
+                    </article>
+
+                    <article class="plan">
+
+                        <h3>Business</h3>
+
+                        <p class="plan-description">
+                            For small and growing teams.
+                        </p>
+
+                        <div class="price">
+                            $99<span>/ month</span>
+                        </div>
+
+                        <ul>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Everything in Professional
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Shared workspace
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Team management
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Priority support
+                            </li>
+                        </ul>
+
+                        <a class="button plan-button" href="#contact">
+                            Inquire
+                            <svg><use href="#arrow"/></svg>
+                        </a>
+
+                    </article>
+
+                    <article class="plan">
+
+                        <h3>Enterprise</h3>
+
+                        <p class="plan-description">
+                            For larger organizations.
+                        </p>
+
+                        <div class="price">
+                            $499+<span>/ month</span>
+                        </div>
+
+                        <ul>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Everything in Business
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Custom deployment
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Organization controls
+                            </li>
+                            <li>
+                                <svg><use href="#check"/></svg>
+                                Dedicated support
+                            </li>
+                        </ul>
+
+                        <a class="button plan-button" href="#contact">
+                            Contact sales
+                            <svg><use href="#arrow"/></svg>
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <div class="custom-integration">
+
+                    <div>
+                        <h3>Custom integrations</h3>
+
+                        <p>
+                            Tailored software integrations starting at
+                            <strong>$500 per project.</strong>
+                        </p>
+                    </div>
+
+                    <a class="text-link" href="#contact">
+                        Get in touch
+                        <svg><use href="#arrow"/></svg>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Company -->
+
+        <section class="container section about-section" id="about">
+
+            <div class="about-title">
+                <h2>About Relay</h2>
+            </div>
+
+            <div class="about-content">
+
+                <p class="about-lead">
+                    Relay is a software integration platform designed
+                    to make AI more useful in everyday work.
+                </p>
+
+                <p>
+                    We aim to simplify the way individuals, developers,
+                    and organizations connect their applications.
+                    By bringing AI and existing software together,
+                    Relay helps reduce repetitive work and improve
+                    workplace productivity.
+                </p>
+
+                <div class="support">
+
+                    <h3>Customer support</h3>
+
+                    <p>
+                        Online assistance, onboarding guides, technical
+                        documentation, and dedicated support for
+                        enterprise customers.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="container contact-layout">
+
+                <div class="contact-intro">
+
+                    <h2>Contact us</h2>
+
+                    <p>
+                        Questions about our platform, subscriptions,
+                        or custom integrations? Get in touch with
+                        the Relay team.
+                    </p>
+
+                </div>
+
+                <address class="contact-details">
+
+                    <div class="contact-entry">
+
+                        <div class="contact-icon">
+                            <svg><use href="#mail"/></svg>
+                        </div>
+
+                        <div>
+                            <span>Email</span>
+                            <strong>hello@relay.example</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-entry">
+
+                        <div class="contact-icon">
+                            <svg><use href="#phone"/></svg>
+                        </div>
+
+                        <div>
+                            <span>Phone</span>
+                            <strong>+1 (209) 123 4567</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="contact-note">
+                        Demo contacts.
+                    </p>
+
+                </address>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="container footer">
+
+        <a class="brand" href="#top">
+            <svg aria-hidden="true"><use href="#logo"/></svg>
+            relay
+        </a>
+
+        <div class="footer-links">
+            <a href="#platform">Platform</a>
+            <a href="#integrations">Integrations</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <span class="copyright">© 2026 Relay</span>
+
+    </footer>
+
+</body>
+</html>
