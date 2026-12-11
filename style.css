@@ -1,4 +1,3 @@
-
 @font-face {
     font-family: "Space Grotesk";
     src: url("./fonts/space-grotesk.woff2") format("woff2");
@@ -360,7 +359,7 @@ h3 {
 
 .demo-status {
     color: var(--subtle);
-    font-size: 11px;
+    font-size: 13px;
 }
 
 .demo-content {
@@ -390,7 +389,7 @@ h3 {
     border-radius: 4px;
 
     color: var(--muted);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 500;
     text-align: center;
 
@@ -478,11 +477,11 @@ h3 {
     margin-bottom: 5px;
 
     color: var(--subtle);
-    font-size: 11px;
+    font-size: 13px;
 }
 
 .request p {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.65;
 }
 
@@ -538,13 +537,13 @@ h3 {
 }
 
 .execution-text strong {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
 }
 
 .execution-text small {
     color: var(--subtle);
-    font-size: 12px;
+    font-size: 13px;
     margin-top: 3px;
 }
 
@@ -567,7 +566,7 @@ h3 {
     border-top: 1px solid #344234;
 
     color: var(--green);
-    font-size: 12px;
+    font-size: 14px;
 }
 
 .demo-result svg {
@@ -597,7 +596,7 @@ h3 {
 .integration-heading p {
     margin-top: 5px;
     color: var(--subtle);
-    font-size: 12px;
+    font-size: 14px;
 }
 
 .integration-groups {
@@ -619,7 +618,7 @@ h3 {
     margin-bottom: 11px;
 
     font-family: var(--body);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 500;
     letter-spacing: 0;
     color: var(--subtle);
@@ -644,7 +643,7 @@ h3 {
     border: 1px solid var(--border);
     border-radius: 4px;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 500;
     white-space: nowrap;
 }
@@ -670,7 +669,7 @@ h3 {
     max-width: 430px;
 
     color: var(--muted);
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.7;
 }
 
@@ -729,31 +728,137 @@ h3 {
     margin-top: 10px;
 
     color: var(--muted);
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.8;
 }
 
-.protocol-note {
+
+
+/* Connection guide */
+
+.connection-guide {
+    margin-top: 32px;
+}
+
+.guide-heading {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 30px;
-
-    margin-top: 24px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
 }
 
-.protocol-note p {
-    max-width: 610px;
+.guide-heading h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
 
-    color: var(--subtle);
+.connection-flow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 80px minmax(0, 1fr) 80px minmax(0, 1fr);
+    align-items: center;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+}
+
+.flow-node {
+    min-width: 0;
+    padding: 15px 12px;
+    text-align: center;
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+    background: var(--background);
+}
+
+.flow-node strong,
+.flow-node small {
+    display: block;
+}
+
+.flow-node strong {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.flow-node small {
+    margin-top: 3px;
+    color: var(--muted);
     font-size: 13px;
 }
 
-.protocol-note .text-link {
-    flex-shrink: 0;
-    font-size: 13px;
+.flow-node.flow-relay {
+    color: var(--accent);
+    background: #201d17;
+    border-color: #68543d;
 }
 
+.flow-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: var(--accent);
+}
+
+.flow-link span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.flow-link svg {
+    width: 27px;
+    height: 27px;
+}
+
+.setup-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: setup;
+}
+
+.setup-steps li {
+    position: relative;
+    padding-left: 30px;
+    counter-increment: setup;
+}
+
+.setup-steps li::before {
+    content: counter(setup) ".";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.setup-steps h4 {
+    margin: 0 0 5px;
+    font-family: var(--heading);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.setup-steps p,
+.guide-note {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.guide-note {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+}
 
 /* Pricing */
 
@@ -808,7 +913,7 @@ h3 {
     margin-top: 6px;
 
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .price {
@@ -827,7 +932,7 @@ h3 {
 
     color: var(--subtle);
     font-family: var(--body);
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 400;
     letter-spacing: 0;
 }
@@ -848,7 +953,7 @@ h3 {
     align-items: flex-start;
     gap: 8px;
 
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.5;
     color: var(--muted);
 }
@@ -866,7 +971,7 @@ h3 {
     margin-top: auto;
     padding: 10px 12px;
 
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .custom-integration {
@@ -885,7 +990,7 @@ h3 {
 .custom-integration p {
     margin-top: 5px;
     color: var(--muted);
-    font-size: 14px;
+    font-size: 15px;
 }
 
 .custom-integration strong {
@@ -893,6 +998,41 @@ h3 {
     font-weight: 500;
 }
 
+
+/* Trial and plan details */
+
+.pricing-note {
+    margin-top: 13px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.trial-offer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 22px;
+    padding: 20px 22px;
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+    background: var(--surface);
+}
+
+.trial-offer h3 {
+    font-size: 18px;
+}
+
+.trial-offer p {
+    max-width: 700px;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.trial-offer .button {
+    flex-shrink: 0;
+}
 
 /* About */
 
@@ -939,7 +1079,7 @@ h3 {
     margin-top: 7px;
 
     color: var(--muted);
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.8;
 }
 
@@ -1008,7 +1148,7 @@ h3 {
     display: block;
 
     color: var(--subtle);
-    font-size: 12px;
+    font-size: 14px;
 }
 
 .contact-entry strong {
@@ -1023,7 +1163,7 @@ h3 {
 .contact-note {
     margin-top: 10px;
     color: var(--subtle);
-    font-size: 11px;
+    font-size: 13px;
 }
 
 
@@ -1058,7 +1198,7 @@ h3 {
 
 .footer-links a {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
 
     transition: color 150ms ease;
 }
@@ -1069,7 +1209,7 @@ h3 {
 
 .copyright {
     color: var(--subtle);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 
@@ -1223,7 +1363,7 @@ h3 {
     }
 
     .navigation nav a {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .hero {
@@ -1282,11 +1422,6 @@ h3 {
         margin-bottom: 14px;
     }
 
-    .protocol-note {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 14px;
-    }
 
     .about-section,
     .contact-layout {
@@ -1345,11 +1480,11 @@ h3 {
     }
 
     .demo-title {
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .demo-status {
-        font-size: 10px;
+        font-size: 13px;
     }
 
     .request,
@@ -1359,15 +1494,45 @@ h3 {
     }
 
     .request p {
-        font-size: 13px;
+        font-size: 15px;
     }
 
     .execution-text strong {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .execution-text small {
-        font-size: 11px;
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .connection-flow {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .flow-link {
+        flex-direction: row;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .flow-link svg {
+        transform: rotate(90deg);
+    }
+
+    .setup-steps {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .trial-offer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
     }
 
 }

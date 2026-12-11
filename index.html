@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -513,24 +512,57 @@
 
             </div>
 
-            <div class="protocol-note">
+            <div class="connection-guide" id="how-it-works">
+                <div class="guide-heading">
+                    <h3>How it works</h3>
+                    <a class="text-link" href="https://modelcontextprotocol.io/"
+                        target="_blank" rel="noopener noreferrer">
+                        Learn about MCP
+                        <svg aria-hidden="true"><use href="#arrow"/></svg>
+                    </a>
+                </div>
 
-                <p>
-                    Built around the Model Context Protocol,
-                    an open standard for connecting AI applications
-                    to external tools and data.
+                <div class="connection-flow" aria-label="AI assistant exchanges requests and results with Relay using MCP; Relay communicates with connected applications through their APIs.">
+                    <div class="flow-node">
+                        <strong>AI assistant</strong>
+                        <small>MCP client</small>
+                    </div>
+                    <div class="flow-link" aria-hidden="true">
+                        <span>MCP</span>
+                        <svg><use href="#logo"/></svg>
+                    </div>
+                    <div class="flow-node flow-relay">
+                        <strong>Relay</strong>
+                        <small>MCP server</small>
+                    </div>
+                    <div class="flow-link" aria-hidden="true">
+                        <span>API</span>
+                        <svg><use href="#logo"/></svg>
+                    </div>
+                    <div class="flow-node">
+                        <strong>Applications</strong>
+                        <small>Connected services</small>
+                    </div>
+                </div>
+
+                <ol class="setup-steps">
+                    <li>
+                        <h4>Connect your accounts</h4>
+                        <p>Select your applications and authorize the permissions you want Relay to use.</p>
+                    </li>
+                    <li>
+                        <h4>Link your AI assistant</h4>
+                        <p>Add Relay as an MCP server in a compatible AI assistant and authorize the connection.</p>
+                    </li>
+                    <li>
+                        <h4>Use your connected tools</h4>
+                        <p>Your assistant sends requests to Relay, which calls the relevant application APIs and returns the results.</p>
+                    </li>
+                </ol>
+
+                <p class="guide-note">
+                    Connections can be revoked, and actions are limited to the permissions granted to Relay.
                 </p>
-
-                <a class="text-link"
-                    href="https://modelcontextprotocol.io/"
-                    target="_blank"
-                    rel="noopener noreferrer">
-
-                    Learn about MCP
-                    <svg><use href="#arrow"/></svg>
-
-                </a>
-
             </div>
 
         </section>
@@ -566,19 +598,19 @@
 
                         <ul>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Personal workspace
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                1 user · 3 app connections
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Essential integrations
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                100 workflow runs per month
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Basic automation
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Single-step workflows
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
+                                <svg aria-hidden="true"><use href="#check"/></svg>
                                 Online support
                             </li>
                         </ul>
@@ -604,20 +636,24 @@
 
                         <ul>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Everything in Individual
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                1 user · 10 app connections
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Expanded integrations
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                500 workflow runs per month
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Advanced workflows
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Multi-step workflows
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Developer tools
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Custom API connections
+                            </li>
+                            <li>
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Online support
                             </li>
                         </ul>
 
@@ -645,19 +681,23 @@
 
                         <ul>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Everything in Professional
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Up to 10 users · 25 app connections
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Shared workspace
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                2,000 workflow runs per month
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Team management
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Shared multi-step workflows
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Team permissions
+                            </li>
+                            <li>
+                                <svg aria-hidden="true"><use href="#check"/></svg>
                                 Priority support
                             </li>
                         </ul>
@@ -683,19 +723,23 @@
 
                         <ul>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Everything in Business
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Custom user &amp; connection limits
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Custom deployment
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Custom monthly workflow allowance
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
-                                Organization controls
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Custom deployment options
                             </li>
                             <li>
-                                <svg><use href="#check"/></svg>
+                                <svg aria-hidden="true"><use href="#check"/></svg>
+                                Organization-level permissions
+                            </li>
+                            <li>
+                                <svg aria-hidden="true"><use href="#check"/></svg>
                                 Dedicated support
                             </li>
                         </ul>
@@ -707,6 +751,21 @@
 
                     </article>
 
+                </div>
+
+                <p class="pricing-note">
+                    One workflow run is one execution of a workflow, whether it contains a single step or multiple steps.
+                </p>
+
+                <div class="trial-offer">
+                    <div>
+                        <h3>14-day free trial</h3>
+                        <p>Try the Individual plan with up to 3 app connections and 100 workflow runs during the trial. No credit card required.</p>
+                    </div>
+                    <a class="button button-outline" href="#contact">
+                        Request a trial
+                        <svg aria-hidden="true"><use href="#arrow"/></svg>
+                    </a>
                 </div>
 
                 <div class="custom-integration">
